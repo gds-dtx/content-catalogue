@@ -1,8 +1,9 @@
-# CODEOWNERS template.
-# Changes to what the site lists need a maintainer's review. Add the owning
-# team for an entry below so they review changes to it as well.
+# Every change needs approval from a member of one of these teams.
+*                                         @gds-dtx/techx-maintainers @gds-dtx/octo-engineering
 
-# *                                       @gds-dtx/techx-maintainers
-# /vocabularies.yml                       @gds-dtx/techx-maintainers
-# /entries/example-incident-reviews.yml   @gds-dtx/techx-maintainers
-# /content/example-incident-reviews/      @gds-dtx/techx-maintainers
+# To add an entry's owning team as reviewers too, add a line for the entry's
+# files. The last line that matches a file decides who owns it, so keep the
+# two teams above on each line, or they can no longer approve that file.
+#
+# /entries/my-standard.yml                @gds-dtx/techx-maintainers @gds-dtx/octo-engineering @gds-dtx/owning-team
+# /content/my-standard/                   @gds-dtx/techx-maintainers @gds-dtx/octo-engineering @gds-dtx/owning-team

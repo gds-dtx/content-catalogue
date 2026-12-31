@@ -1,0 +1,126 @@
+# The values entries may use. A new value needs adding here first, so
+# filters on the site stay consistent.
+
+# The sections of the site, shown in this order, each at its own address
+# (/rules/ and so on). An entry lists the groups it belongs in: one, several
+# or none. An entry in no group is not listed in any section.
+groups:
+  rules:
+    label: Rules
+    description: What government expects of the technology it designs, builds and buys, and of the teams that run it.
+  tools:
+    label: Tools
+    description: Design systems, platforms, products and collections of material that teams can use and build on.
+  methods:
+    label: Methods
+    description: Advice, methods and assessments for doing the work well, to apply with judgement.
+
+types:
+  standard:
+    label: Standard
+    plural: Standards
+    description: Requirements that services, teams or organisations are expected to meet, and are often assessed against.
+    layout: requirements
+    colour: "#1D70B8"
+  principles:
+    label: Principles
+    plural: Principles
+    description: A short set of principles to apply, without detailed requirements.
+    layout: requirements
+    colour: "#0F7A52"
+  policy:
+    label: Policy
+    plural: Policies
+    description: A government position that organisations are expected to follow.
+    layout: policy
+    colour: "#54319F"
+  strategy:
+    label: Strategy
+    plural: Strategies
+    description: Direction and priorities for government, with the commitments that come from them.
+    layout: guide
+    colour: "#8F338E"
+  guidance:
+    label: Guidance
+    plural: Guidance
+    description: Advice on how to do something well, to apply with judgement.
+    layout: guide
+    colour: "#158187"
+  method:
+    label: Method
+    plural: Methods
+    description: A way of working, followed as a sequence of steps.
+    layout: steps
+    colour: "#CA357C"
+  resource:
+    label: Resource
+    plural: Resources
+    description: A collection of material to draw on, such as a design system, handbook or learning hub.
+    layout: tool
+    colour: "#EC7132"
+  product:
+    label: Product
+    plural: Products
+    description: A service or platform that teams use or build on.
+    layout: tool
+    colour: "#CA3434"
+  blog:
+    label: Blog
+    description: Posts sharing news, work in progress and lessons learnt.
+    layout: media
+    colour: "#858686"
+
+# How widely an entry is meant to be used, from the whole public sector to one
+# organisation.
+scope:
+  public-sector:
+    label: Public sector
+    description: For use anywhere in the public sector.
+  government:
+    label: Central government
+    description: For central government departments and their bodies.
+  devolved:
+    label: Devolved government
+    description: For one devolved government and its bodies.
+  organisation:
+    label: Single organisation
+    description: Written for one organisation, but may be useful to others as an example.
+
+professions:
+  architecture:
+    label: Architecture
+  engineering:
+    label: Engineering
+  it-operations:
+    label: IT operations
+
+tags:
+  accessibility: {label: Accessibility}
+  ai: {label: AI}
+  api: {label: APIs}
+  careers: {label: Careers}
+  cloud: {label: Cloud}
+  communities: {label: Communities}
+  data: {label: Data}
+  data-protection: {label: Data protection}
+  design: {label: Design}
+  devops: {label: DevOps}
+  emerging-technology: {label: Emerging technology}
+  end-user-devices: {label: End user devices}
+  ethics: {label: Ethics}
+  governance-and-assurance: {label: Governance and assurance}
+  hosting: {label: Hosting}
+  identity: {label: Identity}
+  incident-management: {label: Incident management}
+  legacy: {label: Legacy}
+  monitoring: {label: Monitoring}
+  open-source: {label: Open source}
+  open-standards: {label: Open standards}
+  procurement: {label: Procurement}
+  security: {label: Security}
+  service-design: {label: Service design}
+  service-management: {label: Service management}
+  software-development: {label: Software development}
+  spend-controls: {label: Spend controls}
+  strategy: {label: Strategy}
+  sustainability: {label: Sustainability}

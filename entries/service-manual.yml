@@ -1,0 +1,22 @@
+id: service-manual
+title: GOV.UK Service Manual
+short_description: Helping teams to create and run great public services that meet the Service Standard.
+long_description: >-
+  It explains how agile delivery works in government and how to run each phase
+  from discovery to live, along with the technology, design, user research and
+  operational practices that help a service succeed. Each part links back to
+  the Service Standard points it helps teams meet.
+type: guidance
+groups: [rules, tools, methods]
+primary: true
+scope: public-sector
+tags: [accessibility, devops, service-design, software-development]
+professions: [engineering, it-operations]
+owner:
+  organisation: Government Digital Service
+applies_to: Teams researching, designing, building and running government services.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/service-manual
+related: [service-standard]

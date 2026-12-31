@@ -1,0 +1,23 @@
+id: service-standard
+title: GOV.UK Service Standard
+short_description: Helps you create and run great public services
+long_description: >-
+  Its 14 points cover understanding users and their problems, making the
+  service simple and accessible, working in a multidisciplinary agile team,
+  choosing the right tools and technology, and operating a reliable, secure
+  service. Central government services are assessed against it as they move
+  through alpha, beta and live.
+type: standard
+groups: [rules, methods]
+primary: true
+scope: public-sector
+tags: [accessibility, open-source, open-standards, security, service-design]
+professions: [architecture, engineering, it-operations]
+owner:
+  organisation: Government Digital Service
+applies_to: Teams building and running government services, which are assessed against it.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/service-manual/service-standard
+related: [service-manual, technology-code-of-practice]

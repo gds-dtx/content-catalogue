@@ -1,0 +1,20 @@
+id: api-technical-and-data-standards
+title: API technical and data standards
+short_description: Design, build and operate APIs in a consistent way
+long_description: >-
+  They help teams build APIs that are consistent, secure and easy to use:
+  following RESTful approaches and open standards, securing and versioning
+  APIs, documenting them, and making them discoverable.
+type: standard
+groups: [rules]
+scope: public-sector
+tags: [api, data, open-standards, security]
+professions: [architecture, engineering]
+owner:
+  organisation: Government Digital Service
+applies_to: Government teams designing, building and running APIs.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/guidance/gds-api-technical-and-data-standards
+related: [open-standards-principles, technology-code-of-practice]

@@ -1,0 +1,21 @@
+id: cabinet-office-digital-handbook
+title: Cabinet Office Digital Handbook
+short_description: Handbook describing the digital landscape within the Cabinet Office
+long_description: >-
+  It brings together the principles, policies, standards and guidance Cabinet
+  Office digital teams follow, covering topics such as cloud platforms,
+  software engineering, data, accessibility and legacy systems. It helps staff
+  and suppliers deliver work that aligns with government policy and good
+  practice.
+type: guidance
+groups: [methods]
+scope: organisation
+tags: [accessibility, cloud, data, legacy, software-development]
+professions: [architecture, engineering, it-operations]
+owner:
+  organisation: Cabinet Office
+applies_to: Cabinet Office staff and suppliers working on digital projects.
+source:
+  type: external
+  name: Cabinet Office
+  path: https://digital-handbook.cabinetoffice.gov.uk/

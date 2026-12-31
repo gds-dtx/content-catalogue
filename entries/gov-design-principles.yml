@@ -1,0 +1,21 @@
+id: gov-design-principles
+title: Government Design Principles
+short_description: The UK government's design principles and examples of how they've been used.
+long_description: >-
+  The 10 principles include starting with user needs, doing less, designing
+  with data, doing the hard work to make it simple, iterating, making things
+  open and being consistent rather than uniform. Each principle comes with
+  examples of how teams have applied it.
+type: principles
+groups: [rules]
+primary: true
+scope: government
+tags: [accessibility, design, service-design]
+professions: [engineering]
+owner:
+  organisation: Government Digital Service
+applies_to: Anyone designing government services, content or products.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/guidance/government-design-principles
